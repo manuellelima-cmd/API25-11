@@ -1,0 +1,23 @@
+body {
+    background: rgb(221, 164, 199);
+    color: rgb(51, 0, 66);
+    font-family: Arial;
+}
+
+.frutas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.card {
+    background: #e9aecb;
+    text-align: center;
+    padding: 20px;
+}
+
+.card img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
